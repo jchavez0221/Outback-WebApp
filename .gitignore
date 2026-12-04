@@ -1,0 +1,17 @@
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+audit_log.txt
+*.log
+uploads/
+attachments/
+documents/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+secrets.json
+backups/
+*.zip
